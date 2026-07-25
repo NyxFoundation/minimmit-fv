@@ -1,5 +1,6 @@
 import Minimmit.Basic
 import Minimmit.Quorum
+import Minimmit.Quorum.Tightness
 import Minimmit.Protocol
 import Minimmit.Axioms
 import Minimmit.Consistency
@@ -19,6 +20,9 @@ graph.
   M/L/nullification quorum thresholds, the abstract `Execution`.
 * `Minimmit.Quorum` — quorum intersection over `Finset` cardinalities
   (Barrier 2), the engine behind Lemmas 5.2–5.4.
+* `Minimmit.Quorum.Tightness` — necessity of `n ≥ 5f + 1`: quorum
+  intersection holds unconditionally, and the binding constraint is the
+  Lemma 5.9 nullify-counting step, which fails at `n = 5f`.
 * `Minimmit.Protocol` — the abstract per-processor state-transition interface
   of Algorithm 1 (`StateView`, `VoteDiscipline`).
 * `Minimmit.Axioms` — idealized cryptography axioms (Barrier 1).

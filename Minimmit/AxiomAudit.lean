@@ -108,4 +108,34 @@ namespace Minimmit
 #guard_msgs in
 #print axioms lemma_5_10
 
+/-!
+Tightness results for the `n ≥ 5f + 1` bound (`Minimmit.Quorum.Tightness`).
+-/
+
+/--
+info: 'Minimmit.quorum_intersect_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+-/
+#guard_msgs in
+#print axioms quorum_intersect_lower_bound
+
+/--
+info: 'Minimmit.quorum_intersect_correct_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+-/
+#guard_msgs in
+#print axioms quorum_intersect_correct_unconditional
+
+/-- info: 'Minimmit.liveness_counting_holds' depends on axioms: [propext, Quot.sound] -/
+#guard_msgs in
+#print axioms liveness_counting_holds
+
+/-- info: 'Minimmit.liveness_counting_fails' depends on axioms: [propext, Quot.sound] -/
+#guard_msgs in
+#print axioms liveness_counting_fails
+
+/--
+info: 'Minimmit.lemma_5_9_counting_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+-/
+#guard_msgs in
+#print axioms lemma_5_9_counting_tight
+
 end Minimmit
