@@ -3,7 +3,7 @@ import Minimmit.Liveness.Lemma5_6
 import Minimmit.Liveness.Lemma5_7
 
 /-!
-# Track B — Liveness
+# Liveness
 
 Lemma 5.5–5.7: view progression + correct-leader finalisation give Liveness.
 

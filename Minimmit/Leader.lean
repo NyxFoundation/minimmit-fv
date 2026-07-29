@@ -12,7 +12,8 @@ variable {Block Message Tx : Type}
 
 `lead(v) = p_{j+1}` with `j = v mod n`, under the 0-indexed labelling
 `p_{i+1} := (i : Fin n)`: view `v` is led by processor `v % n`. Discharges the
-two rotation hypotheses threaded through Tracks B/C — `hrot` (`lemma_5_7`) and
+two rotation hypotheses threaded through the Liveness/Responsiveness layers —
+`hrot` (`lemma_5_7`) and
 `hrr` (`lemma_5_10`) — as theorems about this schedule, and packages the
 resulting corollaries. `StateView.lead` stays abstract, so custom schedules
 remain supported; this is the canonical instance.
