@@ -5,7 +5,7 @@ import Minimmit.Consistency.Lemma5_4
 import Minimmit.Consistency.LogLevel
 
 /-!
-# Track A — Consistency (safety)
+# Consistency (safety)
 
 Lemma 5.1–5.4: one-vote-per-view plus quorum intersection give the invariants
 `(X1)`/`(X2)`, hence Consistency.

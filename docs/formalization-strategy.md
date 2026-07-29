@@ -1,6 +1,6 @@
 ---
 title: Minimmit Lean 4 Formalization Strategy
-last_updated: 2026-07-06
+last_updated: 2026-07-29
 tags:
   - lean4
   - formal-verification
@@ -152,16 +152,16 @@ consecutive leaders are Byzantine, so a correct leader after GST is reached with
 Phase-2 issue** — a sharp contrast with Goldfish (VRF lottery + Chernoff) and
 Simplex (random leader election). Every lemma closes in Phase 1.
 
-## Track structure and dependency graph
+## Proof-layer structure and dependency graph
 
 Three layers, matching §5. All deterministic given the crypto axioms (Barrier 1).
 
-- **Track A — consistency (safety):** Lemma 5.1–5.4. One-vote-per-view + quorum
+- **Consistency (safety):** Lemma 5.1–5.4. One-vote-per-view + quorum
   intersection give invariants `(X1)`/`(X2)`, hence Consistency.
-- **Track B — liveness:** Lemma 5.5–5.7. View progression + correct-leader
+- **Liveness:** Lemma 5.5–5.7. View progression + correct-leader
   finalisation give Liveness.
-- **Track C — optimistic responsiveness:** Lemma 5.8–5.10. Timing-refined
-  versions of the Track-B arguments give latency `O(f_a·Δ + δ)`.
+- **Optimistic responsiveness:** Lemma 5.8–5.10. Timing-refined
+  versions of the Liveness arguments give latency `O(f_a·Δ + δ)`.
 
 Dependency adjacency list (`X ← {…}` means X's proof depends on …; `[crypto]` are
 the idealized-cryptography axioms of Barrier 1):
